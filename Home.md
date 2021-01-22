@@ -1,6 +1,6 @@
 # window powershell에서 pm이 작동되지 않을 때
 
-`
+```
 error message
 
 webpack : 이 시스템에서 스크립트를 실행할 수 없으므로 C:\Users\shimk\AppData\Roaming\npm\webpack.ps1 파일을 로드할 수 없습니다. 자세한 내용은 about_Execution_Policies(https://go.microsoft.com/fwlink/?LinkID=135170)를 참조
@@ -11,7 +11,7 @@ webpack : 이 시스템에서 스크립트를 실행할 수 없으므로 C:\User
     + CategoryInfo          : 보안 오류: (:) [], PSSecurityException
     + FullyQualifiedErrorId : UnauthorizedAccess
 
-`
+```
  
 1. windows PowerShell 프로그램을 관리자 권한으로 실행합니다.
 
