@@ -25,3 +25,26 @@ webpack : 이 시스템에서 스크립트를 실행할 수 없으므로 C:\User
 # pm2 기본 사용법
 
 [pm2 basic](https://www.deok.me/entry/NodeJS-pm2-%EB%A5%BC-%ED%86%B5%ED%95%98%EC%97%AC-NodeJS-%ED%94%84%EB%A1%9C%EC%84%B8%EC%8A%A4-%EA%B4%80%EB%A6%AC%ED%95%98%EA%B8%B0)
+
+
+#npm
+
+###npm 모듈 사용하기
+
+```
+npm init
+// 내 애플리케이션을 npm으로 관리할 수 있도록하는 절차 시작
+```
+* 엔터를 입력 시 자신의 애플리케이션 폴더의 이름이 패키지의 이름이 된다.
+
+```
+npm install -g //global 컴퓨터 전역에서 사용가능하도록 
+npm install -S //현재 패키지(프로젝트)에서만 사용하도록 
+```
+
+보안상의 senitizer
+
+```
+npm i sanitize-html
+```
+<https://www.npmjs.com/package/sanitize-html>
