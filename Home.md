@@ -48,3 +48,5 @@ npm install -S //현재 패키지(프로젝트)에서만 사용하도록
 npm i sanitize-html
 ```
 <https://www.npmjs.com/package/sanitize-html>
+
+- <script>태그를 이용하여 xss 공격을 예방할 수 있다.
