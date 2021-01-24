@@ -50,3 +50,5 @@ npm i sanitize-html
 <https://www.npmjs.com/package/sanitize-html>
 
 - <script>태그를 이용하여 xss 공격을 예방할 수 있다.
+
+<span style="color:red">붉은 색</span>
