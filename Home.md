@@ -42,7 +42,7 @@ npm install -g //global 컴퓨터 전역에서 사용가능하도록
 npm install -S //현재 패키지(프로젝트)에서만 사용하도록 
 ```
 
-<span style="color:blue;">보안상의 senitizer</span>
+<span style="color:blue"> 보안상의 senitizer </span>
 
 ```
 npm i sanitize-html
