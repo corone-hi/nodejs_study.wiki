@@ -42,7 +42,7 @@ npm install -g //global 컴퓨터 전역에서 사용가능하도록
 npm install -S //현재 패키지(프로젝트)에서만 사용하도록 
 ```
 
-<span style="color:blue"> 보안상의 senitizer </span>
+💥💥보안상의 senitizer 
 
 ```
 npm i sanitize-html
@@ -50,5 +50,3 @@ npm i sanitize-html
 <https://www.npmjs.com/package/sanitize-html>
 
 - <script>태그를 이용하여 xss 공격을 예방할 수 있다.
-
-<span style="color:red">붉은 색</span>
